@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "33844302142",
+    "firebase_url": "https://shopping-cart-19b2b-default-rtdb.firebaseio.com",
+    "project_id": "shopping-cart-19b2b",
+    "storage_bucket": "shopping-cart-19b2b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:33844302142:android:6be8feed56bb1bd9a99c6f",
+        "android_client_info": {
+          "package_name": "com.example.ownerside"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXIxBRbLZB7DhJ7DkinoykaMTJq6FKUtM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:33844302142:android:5463eba166009293a99c6f",
+        "android_client_info": {
+          "package_name": "com.shopping"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXIxBRbLZB7DhJ7DkinoykaMTJq6FKUtM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:33844302142:android:d727c60c54c0b72fa99c6f",
+        "android_client_info": {
+          "package_name": "com.shoppingcart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXIxBRbLZB7DhJ7DkinoykaMTJq6FKUtM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
